@@ -1,0 +1,602 @@
+{
+  "export": {
+    "source": "Jira Cloud (synthetic)",
+    "exported_at": "2026-09-24T16:00:00+02:00",
+    "jql": "project = NHK ORDER BY key ASC",
+    "project": {
+      "key": "NHK",
+      "name": "Nordhavn Kommune",
+      "workflow_statuses": [
+        "To Do",
+        "In Progress",
+        "Blocked",
+        "Customer Review",
+        "Done"
+      ]
+    }
+  },
+  "issues": [
+    {
+      "key": "NHK-101",
+      "summary": "Kick-off workshop with Nordhavn HR",
+      "issuetype": "Task",
+      "status": "Done",
+      "epic": "Project setup",
+      "assignee": "Ingrid Solberg",
+      "reporter": "Ingrid Solberg",
+      "created": "2026-06-04T08:30:00+02:00",
+      "updated": "2026-06-17T15:05:00+02:00",
+      "duedate": "2026-06-12",
+      "labels": [],
+      "comment_count": 8,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-06-17T13:00:00+02:00",
+          "by": "Ingrid Solberg"
+        }
+      ]
+    },
+    {
+      "key": "NHK-102",
+      "summary": "Agree project plan and steering group dates",
+      "issuetype": "Task",
+      "status": "Done",
+      "epic": "Project setup",
+      "assignee": "Ingrid Solberg",
+      "reporter": "Ingrid Solberg",
+      "created": "2026-06-17T08:30:00+02:00",
+      "updated": "2026-07-10T15:05:00+02:00",
+      "duedate": "2026-06-19",
+      "labels": [],
+      "comment_count": 1,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-07-10T13:00:00+02:00",
+          "by": "Ingrid Solberg"
+        }
+      ]
+    },
+    {
+      "key": "NHK-103",
+      "summary": "Set up customer test environment",
+      "issuetype": "Task",
+      "status": "Done",
+      "epic": "Project setup",
+      "assignee": "Erik Haugen",
+      "reporter": "Erik Haugen",
+      "created": "2026-06-08T08:30:00+02:00",
+      "updated": "2026-06-30T15:05:00+02:00",
+      "duedate": "2026-06-26",
+      "labels": [],
+      "comment_count": 9,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-06-30T13:00:00+02:00",
+          "by": "Erik Haugen"
+        }
+      ]
+    },
+    {
+      "key": "NHK-104",
+      "summary": "Receive org structure file",
+      "issuetype": "Data request",
+      "status": "Done",
+      "epic": "Core HR data migration",
+      "assignee": "Erik Haugen",
+      "reporter": "Erik Haugen",
+      "created": "2026-06-18T08:30:00+02:00",
+      "updated": "2026-07-04T15:05:00+02:00",
+      "duedate": "2026-07-03",
+      "labels": [
+        "customer-action"
+      ],
+      "comment_count": 9,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-07-04T13:00:00+02:00",
+          "by": "Erik Haugen"
+        }
+      ]
+    },
+    {
+      "key": "NHK-105",
+      "summary": "Receive employee master data file",
+      "issuetype": "Data request",
+      "status": "Done",
+      "epic": "Core HR data migration",
+      "assignee": "Erik Haugen",
+      "reporter": "Erik Haugen",
+      "created": "2026-06-18T08:30:00+02:00",
+      "updated": "2026-07-25T15:05:00+02:00",
+      "duedate": "2026-08-14",
+      "labels": [
+        "customer-action"
+      ],
+      "comment_count": 9,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-07-06T13:00:00+02:00",
+          "by": "Erik Haugen"
+        },
+        {
+          "field": "duedate",
+          "from": "2026-07-31",
+          "to": "2026-08-14",
+          "at": "2026-07-25T10:15:00+02:00",
+          "by": "Erik Haugen"
+        }
+      ]
+    },
+    {
+      "key": "NHK-106",
+      "summary": "Map payroll codes to CatalystOne pay elements",
+      "issuetype": "Task",
+      "status": "In Progress",
+      "epic": "Core HR data migration",
+      "assignee": "Erik Haugen",
+      "reporter": "Erik Haugen",
+      "created": "2026-06-15T08:30:00+02:00",
+      "updated": "2026-09-09T15:05:00+02:00",
+      "duedate": "2026-09-25",
+      "labels": [],
+      "comment_count": 9,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "In Progress",
+          "at": "2026-06-18T13:00:00+02:00",
+          "by": "Erik Haugen"
+        },
+        {
+          "field": "duedate",
+          "from": "2026-09-11",
+          "to": "2026-09-25",
+          "at": "2026-09-09T10:15:00+02:00",
+          "by": "Erik Haugen"
+        }
+      ]
+    },
+    {
+      "key": "NHK-107",
+      "summary": "Migration test run 1",
+      "issuetype": "Task",
+      "status": "Done",
+      "epic": "Core HR data migration",
+      "assignee": "Erik Haugen",
+      "reporter": "Erik Haugen",
+      "created": "2026-06-03T08:30:00+02:00",
+      "updated": "2026-06-09T15:05:00+02:00",
+      "duedate": "2026-09-04",
+      "labels": [],
+      "comment_count": 4,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-06-09T13:00:00+02:00",
+          "by": "Erik Haugen"
+        }
+      ]
+    },
+    {
+      "key": "NHK-108",
+      "summary": "Migration test run 2",
+      "issuetype": "Task",
+      "status": "To Do",
+      "epic": "Core HR data migration",
+      "assignee": "Erik Haugen",
+      "reporter": "Erik Haugen",
+      "created": "2026-06-04T08:30:00+02:00",
+      "updated": "2026-06-04T15:05:00+02:00",
+      "duedate": "2026-10-02",
+      "labels": [],
+      "comment_count": 7,
+      "changelog": []
+    },
+    {
+      "key": "NHK-109",
+      "summary": "Fix duplicate employee numbers from test run 1",
+      "issuetype": "Bug",
+      "status": "In Progress",
+      "epic": "Core HR data migration",
+      "assignee": "Erik Haugen",
+      "reporter": "Erik Haugen",
+      "created": "2026-06-01T08:30:00+02:00",
+      "updated": "2026-06-25T15:05:00+02:00",
+      "duedate": "2026-09-18",
+      "labels": [],
+      "comment_count": 7,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "In Progress",
+          "at": "2026-06-25T13:00:00+02:00",
+          "by": "Erik Haugen"
+        }
+      ]
+    },
+    {
+      "key": "NHK-110",
+      "summary": "Customer sign-off on migrated org structure",
+      "issuetype": "Task",
+      "status": "Customer Review",
+      "epic": "Core HR data migration",
+      "assignee": "Ingrid Solberg",
+      "reporter": "Ingrid Solberg",
+      "created": "2026-06-11T08:30:00+02:00",
+      "updated": "2026-06-20T15:05:00+02:00",
+      "duedate": "2026-09-23",
+      "labels": [
+        "customer-action"
+      ],
+      "comment_count": 6,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Customer Review",
+          "at": "2026-06-20T13:00:00+02:00",
+          "by": "Ingrid Solberg"
+        }
+      ]
+    },
+    {
+      "key": "NHK-111",
+      "summary": "Configure absence types per tariff agreement",
+      "issuetype": "Task",
+      "status": "Done",
+      "epic": "Absence configuration",
+      "assignee": "Ingrid Solberg",
+      "reporter": "Ingrid Solberg",
+      "created": "2026-06-09T08:30:00+02:00",
+      "updated": "2026-06-23T15:05:00+02:00",
+      "duedate": "2026-08-28",
+      "labels": [],
+      "comment_count": 5,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-06-23T13:00:00+02:00",
+          "by": "Ingrid Solberg"
+        }
+      ]
+    },
+    {
+      "key": "NHK-112",
+      "summary": "Configure absence approval chains",
+      "issuetype": "Task",
+      "status": "Done",
+      "epic": "Absence configuration",
+      "assignee": "Ingrid Solberg",
+      "reporter": "Ingrid Solberg",
+      "created": "2026-06-13T08:30:00+02:00",
+      "updated": "2026-07-02T15:05:00+02:00",
+      "duedate": "2026-09-04",
+      "labels": [],
+      "comment_count": 1,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-07-02T13:00:00+02:00",
+          "by": "Ingrid Solberg"
+        }
+      ]
+    },
+    {
+      "key": "NHK-113",
+      "summary": "Absence balance import",
+      "issuetype": "Task",
+      "status": "In Progress",
+      "epic": "Absence configuration",
+      "assignee": "Erik Haugen",
+      "reporter": "Erik Haugen",
+      "created": "2026-06-11T08:30:00+02:00",
+      "updated": "2026-06-16T15:05:00+02:00",
+      "duedate": "2026-09-30",
+      "labels": [],
+      "comment_count": 8,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "In Progress",
+          "at": "2026-06-16T13:00:00+02:00",
+          "by": "Erik Haugen"
+        }
+      ]
+    },
+    {
+      "key": "NHK-114",
+      "summary": "Customer test of absence flows",
+      "issuetype": "Task",
+      "status": "To Do",
+      "epic": "Absence configuration",
+      "assignee": "Ingrid Solberg",
+      "reporter": "Ingrid Solberg",
+      "created": "2026-06-18T08:30:00+02:00",
+      "updated": "2026-06-18T15:05:00+02:00",
+      "duedate": "2026-10-09",
+      "labels": [
+        "customer-action"
+      ],
+      "comment_count": 4,
+      "changelog": []
+    },
+    {
+      "key": "NHK-115",
+      "summary": "Configure appraisal template",
+      "issuetype": "Task",
+      "status": "Done",
+      "epic": "Performance module",
+      "assignee": "Ingrid Solberg",
+      "reporter": "Ingrid Solberg",
+      "created": "2026-06-10T08:30:00+02:00",
+      "updated": "2026-06-27T15:05:00+02:00",
+      "duedate": "2026-09-11",
+      "labels": [],
+      "comment_count": 2,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-06-27T13:00:00+02:00",
+          "by": "Ingrid Solberg"
+        }
+      ]
+    },
+    {
+      "key": "NHK-116",
+      "summary": "Configure goal cascading",
+      "issuetype": "Task",
+      "status": "In Progress",
+      "epic": "Performance module",
+      "assignee": "Ingrid Solberg",
+      "reporter": "Ingrid Solberg",
+      "created": "2026-06-21T08:30:00+02:00",
+      "updated": "2026-07-16T15:05:00+02:00",
+      "duedate": "2026-09-30",
+      "labels": [],
+      "comment_count": 9,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "In Progress",
+          "at": "2026-07-16T13:00:00+02:00",
+          "by": "Ingrid Solberg"
+        }
+      ]
+    },
+    {
+      "key": "NHK-117",
+      "summary": "Customer review of appraisal template",
+      "issuetype": "Task",
+      "status": "Customer Review",
+      "epic": "Performance module",
+      "assignee": "Ingrid Solberg",
+      "reporter": "Ingrid Solberg",
+      "created": "2026-06-10T08:30:00+02:00",
+      "updated": "2026-06-13T15:05:00+02:00",
+      "duedate": "2026-09-25",
+      "labels": [
+        "customer-action"
+      ],
+      "comment_count": 5,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Customer Review",
+          "at": "2026-06-13T13:00:00+02:00",
+          "by": "Ingrid Solberg"
+        }
+      ]
+    },
+    {
+      "key": "NHK-118",
+      "summary": "Payroll export integration spec",
+      "issuetype": "Task",
+      "status": "Done",
+      "epic": "Integrations",
+      "assignee": "Erik Haugen",
+      "reporter": "Erik Haugen",
+      "created": "2026-06-12T08:30:00+02:00",
+      "updated": "2026-06-29T15:05:00+02:00",
+      "duedate": "2026-08-21",
+      "labels": [],
+      "comment_count": 6,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-06-29T13:00:00+02:00",
+          "by": "Erik Haugen"
+        }
+      ]
+    },
+    {
+      "key": "NHK-119",
+      "summary": "Build payroll export integration",
+      "issuetype": "Task",
+      "status": "In Progress",
+      "epic": "Integrations",
+      "assignee": "Erik Haugen",
+      "reporter": "Erik Haugen",
+      "created": "2026-06-03T08:30:00+02:00",
+      "updated": "2026-06-18T15:05:00+02:00",
+      "duedate": "2026-10-09",
+      "labels": [],
+      "comment_count": 9,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "In Progress",
+          "at": "2026-06-18T13:00:00+02:00",
+          "by": "Erik Haugen"
+        }
+      ]
+    },
+    {
+      "key": "NHK-120",
+      "summary": "Active Directory user provisioning",
+      "issuetype": "Task",
+      "status": "Blocked",
+      "epic": "Integrations",
+      "assignee": "Erik Haugen",
+      "reporter": "Erik Haugen",
+      "created": "2026-06-18T08:30:00+02:00",
+      "updated": "2026-07-06T15:05:00+02:00",
+      "duedate": "2026-09-18",
+      "labels": [
+        "customer-action",
+        "waiting-it"
+      ],
+      "comment_count": 1,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Blocked",
+          "at": "2026-07-06T13:00:00+02:00",
+          "by": "Erik Haugen"
+        }
+      ]
+    },
+    {
+      "key": "NHK-121",
+      "summary": "SSO configuration with Nordhavn Entra ID",
+      "issuetype": "Task",
+      "status": "To Do",
+      "epic": "Integrations",
+      "assignee": "Erik Haugen",
+      "reporter": "Erik Haugen",
+      "created": "2026-06-14T08:30:00+02:00",
+      "updated": "2026-06-14T15:05:00+02:00",
+      "duedate": "2026-10-09",
+      "labels": [
+        "customer-action"
+      ],
+      "comment_count": 8,
+      "changelog": []
+    },
+    {
+      "key": "NHK-122",
+      "summary": "Admin training session 1",
+      "issuetype": "Task",
+      "status": "To Do",
+      "epic": "Training and handover",
+      "assignee": "Ingrid Solberg",
+      "reporter": "Ingrid Solberg",
+      "created": "2026-06-20T08:30:00+02:00",
+      "updated": "2026-06-20T15:05:00+02:00",
+      "duedate": "2026-10-14",
+      "labels": [],
+      "comment_count": 7,
+      "changelog": []
+    },
+    {
+      "key": "NHK-123",
+      "summary": "Admin training session 2",
+      "issuetype": "Task",
+      "status": "To Do",
+      "epic": "Training and handover",
+      "assignee": "Ingrid Solberg",
+      "reporter": "Ingrid Solberg",
+      "created": "2026-06-13T08:30:00+02:00",
+      "updated": "2026-06-13T15:05:00+02:00",
+      "duedate": "2026-10-21",
+      "labels": [],
+      "comment_count": 8,
+      "changelog": []
+    },
+    {
+      "key": "NHK-124",
+      "summary": "Manager training material",
+      "issuetype": "Task",
+      "status": "To Do",
+      "epic": "Training and handover",
+      "assignee": "Ingrid Solberg",
+      "reporter": "Ingrid Solberg",
+      "created": "2026-06-09T08:30:00+02:00",
+      "updated": "2026-06-09T15:05:00+02:00",
+      "duedate": "2026-10-23",
+      "labels": [],
+      "comment_count": 6,
+      "changelog": []
+    },
+    {
+      "key": "NHK-125",
+      "summary": "Hand over to Customer Success",
+      "issuetype": "Task",
+      "status": "To Do",
+      "epic": "Training and handover",
+      "assignee": "Ingrid Solberg",
+      "reporter": "Ingrid Solberg",
+      "created": "2026-06-19T08:30:00+02:00",
+      "updated": "2026-06-19T15:05:00+02:00",
+      "duedate": "2026-11-13",
+      "labels": [],
+      "comment_count": 7,
+      "changelog": []
+    },
+    {
+      "key": "NHK-126",
+      "summary": "Go-live readiness check",
+      "issuetype": "Milestone",
+      "status": "To Do",
+      "epic": "Go-live",
+      "assignee": "Ingrid Solberg",
+      "reporter": "Ingrid Solberg",
+      "created": "2026-06-17T08:30:00+02:00",
+      "updated": "2026-06-17T15:05:00+02:00",
+      "duedate": "2026-10-28",
+      "labels": [
+        "milestone"
+      ],
+      "comment_count": 8,
+      "changelog": []
+    },
+    {
+      "key": "NHK-127",
+      "summary": "Go-live Nordhavn Kommune",
+      "issuetype": "Milestone",
+      "status": "To Do",
+      "epic": "Go-live",
+      "assignee": "Ingrid Solberg",
+      "reporter": "Ingrid Solberg",
+      "created": "2026-06-01T08:30:00+02:00",
+      "updated": "2026-06-01T15:05:00+02:00",
+      "duedate": "2026-11-02",
+      "labels": [
+        "milestone"
+      ],
+      "comment_count": 9,
+      "changelog": []
+    }
+  ]
+}

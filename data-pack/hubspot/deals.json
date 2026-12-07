@@ -1,0 +1,80 @@
+{
+  "export": {
+    "source": "HubSpot CRM deals (synthetic)",
+    "exported_at": "2026-09-24T16:00:00+02:00"
+  },
+  "deals": [
+    {
+      "deal_id": "9001234501",
+      "deal_name": "Nordhavn Kommune: HCM + Performance",
+      "company": "Nordhavn Kommune",
+      "country": "NO",
+      "employees": 3200,
+      "modules": [
+        "HCM Core",
+        "Absence",
+        "Performance"
+      ],
+      "contract_signed": "2026-05-20",
+      "contracted_go_live": "2026-11-02",
+      "jira_project": "NHK",
+      "onboarding_lead": "Ingrid Solberg",
+      "deal_owner": "Henrik Aas",
+      "customer_contact": {
+        "name": "Tone Rasmussen",
+        "role": "HR Director",
+        "email": "tone.rasmussen@nordhavn.example"
+      },
+      "arr_nok": 1450000,
+      "internal_notes": "Reference customer candidate for public sector. Do not discuss reference status with the customer yet."
+    },
+    {
+      "deal_id": "9001234502",
+      "deal_name": "Vestlandske Energi: HCM + Engage",
+      "company": "Vestlandske Energi AS",
+      "country": "NO",
+      "employees": 1400,
+      "modules": [
+        "HCM Core",
+        "Absence",
+        "Performance",
+        "Engage"
+      ],
+      "contract_signed": "2026-04-28",
+      "contracted_go_live": "2026-10-19",
+      "jira_project": "VLE",
+      "onboarding_lead": "Jonas Berg",
+      "deal_owner": "Henrik Aas",
+      "customer_contact": {
+        "name": "Arne Vik",
+        "role": "HR Systems Manager",
+        "email": "arne.vik@vestlandske-energi.example"
+      },
+      "arr_nok": 980000,
+      "internal_notes": "Renewal-sensitive. Customer escalated timeline concerns to our CCO in August. Time and attendance integration added as goodwill, not invoiced."
+    },
+    {
+      "deal_id": "9001234503",
+      "deal_name": "Kvarnby Logistik: HCM",
+      "company": "Kvarnby Logistik AB",
+      "country": "SE",
+      "employees": 900,
+      "modules": [
+        "HCM Core",
+        "Absence"
+      ],
+      "contract_signed": "2026-08-17",
+      "contracted_go_live": "2027-01-11",
+      "jira_project": "KVL",
+      "onboarding_lead": "Maja Lindqvist",
+      "deal_owner": "Linnea Sjöberg",
+      "customer_contact": {
+        "name": "Karin Ek",
+        "role": "HR Manager",
+        "email": "karin.ek@kvarnby.example"
+      },
+      "arr_nok": 610000,
+      "internal_notes": "Competitive deal against a local vendor. Discount of 18 percent year one."
+    }
+  ]
+}

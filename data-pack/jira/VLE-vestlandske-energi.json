@@ -1,0 +1,613 @@
+{
+  "export": {
+    "source": "Jira Cloud (synthetic)",
+    "exported_at": "2026-09-24T16:00:00+02:00",
+    "jql": "project = VLE ORDER BY key ASC",
+    "project": {
+      "key": "VLE",
+      "name": "Vestlandske Energi AS",
+      "workflow_statuses": [
+        "To Do",
+        "In Progress",
+        "Blocked",
+        "Customer Review",
+        "Done"
+      ]
+    }
+  },
+  "issues": [
+    {
+      "key": "VLE-201",
+      "summary": "Kick-off workshop with Vestlandske Energi",
+      "issuetype": "Task",
+      "status": "Done",
+      "epic": "Project setup",
+      "assignee": "Jonas Berg",
+      "reporter": "Jonas Berg",
+      "created": "2026-05-18T08:30:00+02:00",
+      "updated": "2026-05-25T15:05:00+02:00",
+      "duedate": "2026-05-22",
+      "labels": [],
+      "comment_count": 0,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-05-25T13:00:00+02:00",
+          "by": "Jonas Berg"
+        }
+      ]
+    },
+    {
+      "key": "VLE-202",
+      "summary": "Agree project plan and steering group dates",
+      "issuetype": "Task",
+      "status": "Done",
+      "epic": "Project setup",
+      "assignee": "Jonas Berg",
+      "reporter": "Jonas Berg",
+      "created": "2026-05-27T08:30:00+02:00",
+      "updated": "2026-06-20T15:05:00+02:00",
+      "duedate": "2026-05-29",
+      "labels": [],
+      "comment_count": 1,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-06-20T13:00:00+02:00",
+          "by": "Jonas Berg"
+        }
+      ]
+    },
+    {
+      "key": "VLE-203",
+      "summary": "Set up customer test environment",
+      "issuetype": "Task",
+      "status": "Done",
+      "epic": "Project setup",
+      "assignee": "Sara Nilsen",
+      "reporter": "Sara Nilsen",
+      "created": "2026-05-30T08:30:00+02:00",
+      "updated": "2026-06-15T15:05:00+02:00",
+      "duedate": "2026-06-05",
+      "labels": [],
+      "comment_count": 7,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-06-15T13:00:00+02:00",
+          "by": "Sara Nilsen"
+        }
+      ]
+    },
+    {
+      "key": "VLE-204",
+      "summary": "Receive org structure file",
+      "issuetype": "Data request",
+      "status": "Done",
+      "epic": "Core HR data migration",
+      "assignee": "Sara Nilsen",
+      "reporter": "Sara Nilsen",
+      "created": "2026-05-15T08:30:00+02:00",
+      "updated": "2026-06-02T15:05:00+02:00",
+      "duedate": "2026-06-19",
+      "labels": [
+        "customer-action"
+      ],
+      "comment_count": 3,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-06-02T13:00:00+02:00",
+          "by": "Sara Nilsen"
+        }
+      ]
+    },
+    {
+      "key": "VLE-205",
+      "summary": "Receive payroll master file",
+      "issuetype": "Data request",
+      "status": "Blocked",
+      "epic": "Core HR data migration",
+      "assignee": "Sara Nilsen",
+      "reporter": "Sara Nilsen",
+      "created": "2026-05-14T08:30:00+02:00",
+      "updated": "2026-09-07T15:05:00+02:00",
+      "duedate": "2026-09-25",
+      "labels": [
+        "customer-action"
+      ],
+      "comment_count": 7,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Blocked",
+          "at": "2026-06-07T13:00:00+02:00",
+          "by": "Sara Nilsen"
+        },
+        {
+          "field": "duedate",
+          "from": "2026-08-07",
+          "to": "2026-08-28",
+          "at": "2026-08-01T10:15:00+02:00",
+          "by": "Sara Nilsen"
+        },
+        {
+          "field": "duedate",
+          "from": "2026-08-28",
+          "to": "2026-09-11",
+          "at": "2026-08-22T10:15:00+02:00",
+          "by": "Sara Nilsen"
+        },
+        {
+          "field": "duedate",
+          "from": "2026-09-11",
+          "to": "2026-09-25",
+          "at": "2026-09-07T10:15:00+02:00",
+          "by": "Sara Nilsen"
+        }
+      ]
+    },
+    {
+      "key": "VLE-206",
+      "summary": "Map payroll codes to CatalystOne pay elements",
+      "issuetype": "Task",
+      "status": "Blocked",
+      "epic": "Core HR data migration",
+      "assignee": "Sara Nilsen",
+      "reporter": "Sara Nilsen",
+      "created": "2026-05-28T08:30:00+02:00",
+      "updated": "2026-09-06T15:05:00+02:00",
+      "duedate": "2026-10-02",
+      "labels": [],
+      "comment_count": 4,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Blocked",
+          "at": "2026-06-12T13:00:00+02:00",
+          "by": "Sara Nilsen"
+        },
+        {
+          "field": "duedate",
+          "from": "2026-08-21",
+          "to": "2026-09-11",
+          "at": "2026-08-18T10:15:00+02:00",
+          "by": "Sara Nilsen"
+        },
+        {
+          "field": "duedate",
+          "from": "2026-09-11",
+          "to": "2026-10-02",
+          "at": "2026-09-06T10:15:00+02:00",
+          "by": "Sara Nilsen"
+        }
+      ]
+    },
+    {
+      "key": "VLE-207",
+      "summary": "Migration test run 1",
+      "issuetype": "Task",
+      "status": "To Do",
+      "epic": "Core HR data migration",
+      "assignee": "Sara Nilsen",
+      "reporter": "Sara Nilsen",
+      "created": "2026-05-28T08:30:00+02:00",
+      "updated": "2026-09-13T15:05:00+02:00",
+      "duedate": "2026-10-05",
+      "labels": [],
+      "comment_count": 7,
+      "changelog": [
+        {
+          "field": "duedate",
+          "from": "2026-08-28",
+          "to": "2026-09-18",
+          "at": "2026-08-22T10:15:00+02:00",
+          "by": "Sara Nilsen"
+        },
+        {
+          "field": "duedate",
+          "from": "2026-09-18",
+          "to": "2026-10-05",
+          "at": "2026-09-13T10:15:00+02:00",
+          "by": "Sara Nilsen"
+        }
+      ]
+    },
+    {
+      "key": "VLE-208",
+      "summary": "Migration test run 2",
+      "issuetype": "Task",
+      "status": "To Do",
+      "epic": "Core HR data migration",
+      "assignee": "Sara Nilsen",
+      "reporter": "Sara Nilsen",
+      "created": "2026-05-23T08:30:00+02:00",
+      "updated": "2026-09-14T15:05:00+02:00",
+      "duedate": "2026-10-12",
+      "labels": [],
+      "comment_count": 3,
+      "changelog": [
+        {
+          "field": "duedate",
+          "from": "2026-09-18",
+          "to": "2026-10-12",
+          "at": "2026-09-14T10:15:00+02:00",
+          "by": "Sara Nilsen"
+        }
+      ]
+    },
+    {
+      "key": "VLE-209",
+      "summary": "Customer sign-off on migrated data",
+      "issuetype": "Task",
+      "status": "To Do",
+      "epic": "Core HR data migration",
+      "assignee": "Jonas Berg",
+      "reporter": "Jonas Berg",
+      "created": "2026-05-20T08:30:00+02:00",
+      "updated": "2026-09-22T15:05:00+02:00",
+      "duedate": "2026-10-14",
+      "labels": [
+        "customer-action"
+      ],
+      "comment_count": 0,
+      "changelog": [
+        {
+          "field": "duedate",
+          "from": "2026-09-25",
+          "to": "2026-10-14",
+          "at": "2026-09-22T10:15:00+02:00",
+          "by": "Jonas Berg"
+        }
+      ]
+    },
+    {
+      "key": "VLE-210",
+      "summary": "Configure absence types per tariff agreement",
+      "issuetype": "Task",
+      "status": "Done",
+      "epic": "Absence configuration",
+      "assignee": "Jonas Berg",
+      "reporter": "Jonas Berg",
+      "created": "2026-05-12T08:30:00+02:00",
+      "updated": "2026-05-19T15:05:00+02:00",
+      "duedate": "2026-07-10",
+      "labels": [],
+      "comment_count": 9,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-05-19T13:00:00+02:00",
+          "by": "Jonas Berg"
+        }
+      ]
+    },
+    {
+      "key": "VLE-211",
+      "summary": "Configure shift-based absence rules",
+      "issuetype": "Task",
+      "status": "In Progress",
+      "epic": "Absence configuration",
+      "assignee": "Jonas Berg",
+      "reporter": "Jonas Berg",
+      "created": "2026-05-25T08:30:00+02:00",
+      "updated": "2026-08-09T15:05:00+02:00",
+      "duedate": "2026-09-18",
+      "labels": [
+        "scope-change"
+      ],
+      "comment_count": 5,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "In Progress",
+          "at": "2026-06-12T13:00:00+02:00",
+          "by": "Jonas Berg"
+        },
+        {
+          "field": "duedate",
+          "from": "2026-08-14",
+          "to": "2026-09-18",
+          "at": "2026-08-09T10:15:00+02:00",
+          "by": "Jonas Berg"
+        }
+      ]
+    },
+    {
+      "key": "VLE-212",
+      "summary": "Customer test of absence flows",
+      "issuetype": "Task",
+      "status": "To Do",
+      "epic": "Absence configuration",
+      "assignee": "Jonas Berg",
+      "reporter": "Jonas Berg",
+      "created": "2026-05-17T08:30:00+02:00",
+      "updated": "2026-09-13T15:05:00+02:00",
+      "duedate": "2026-10-07",
+      "labels": [
+        "customer-action"
+      ],
+      "comment_count": 7,
+      "changelog": [
+        {
+          "field": "duedate",
+          "from": "2026-09-16",
+          "to": "2026-10-07",
+          "at": "2026-09-13T10:15:00+02:00",
+          "by": "Jonas Berg"
+        }
+      ]
+    },
+    {
+      "key": "VLE-213",
+      "summary": "Configure appraisal template",
+      "issuetype": "Task",
+      "status": "Done",
+      "epic": "Performance module",
+      "assignee": "Jonas Berg",
+      "reporter": "Jonas Berg",
+      "created": "2026-05-25T08:30:00+02:00",
+      "updated": "2026-06-13T15:05:00+02:00",
+      "duedate": "2026-08-21",
+      "labels": [],
+      "comment_count": 7,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-06-13T13:00:00+02:00",
+          "by": "Jonas Berg"
+        }
+      ]
+    },
+    {
+      "key": "VLE-214",
+      "summary": "Customer review of appraisal template",
+      "issuetype": "Task",
+      "status": "Customer Review",
+      "epic": "Performance module",
+      "assignee": "Jonas Berg",
+      "reporter": "Jonas Berg",
+      "created": "2026-05-24T08:30:00+02:00",
+      "updated": "2026-06-13T15:05:00+02:00",
+      "duedate": "2026-09-11",
+      "labels": [
+        "customer-action"
+      ],
+      "comment_count": 0,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Customer Review",
+          "at": "2026-06-13T13:00:00+02:00",
+          "by": "Jonas Berg"
+        }
+      ]
+    },
+    {
+      "key": "VLE-215",
+      "summary": "Payroll export integration spec",
+      "issuetype": "Task",
+      "status": "Done",
+      "epic": "Integrations",
+      "assignee": "Sara Nilsen",
+      "reporter": "Sara Nilsen",
+      "created": "2026-05-20T08:30:00+02:00",
+      "updated": "2026-06-02T15:05:00+02:00",
+      "duedate": "2026-07-24",
+      "labels": [],
+      "comment_count": 7,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-06-02T13:00:00+02:00",
+          "by": "Sara Nilsen"
+        }
+      ]
+    },
+    {
+      "key": "VLE-216",
+      "summary": "Build payroll export integration",
+      "issuetype": "Task",
+      "status": "Blocked",
+      "epic": "Integrations",
+      "assignee": "Sara Nilsen",
+      "reporter": "Sara Nilsen",
+      "created": "2026-05-14T08:30:00+02:00",
+      "updated": "2026-09-12T15:05:00+02:00",
+      "duedate": "2026-10-02",
+      "labels": [],
+      "comment_count": 8,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Blocked",
+          "at": "2026-06-08T13:00:00+02:00",
+          "by": "Sara Nilsen"
+        },
+        {
+          "field": "duedate",
+          "from": "2026-08-28",
+          "to": "2026-09-18",
+          "at": "2026-08-24T10:15:00+02:00",
+          "by": "Sara Nilsen"
+        },
+        {
+          "field": "duedate",
+          "from": "2026-09-18",
+          "to": "2026-10-02",
+          "at": "2026-09-12T10:15:00+02:00",
+          "by": "Sara Nilsen"
+        }
+      ]
+    },
+    {
+      "key": "VLE-217",
+      "summary": "Time and attendance integration (added scope)",
+      "issuetype": "Task",
+      "status": "In Progress",
+      "epic": "Integrations",
+      "assignee": "Sara Nilsen",
+      "reporter": "Sara Nilsen",
+      "created": "2026-05-19T08:30:00+02:00",
+      "updated": "2026-06-05T15:05:00+02:00",
+      "duedate": "2026-10-09",
+      "labels": [
+        "scope-change"
+      ],
+      "comment_count": 2,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "In Progress",
+          "at": "2026-06-05T13:00:00+02:00",
+          "by": "Sara Nilsen"
+        }
+      ]
+    },
+    {
+      "key": "VLE-218",
+      "summary": "SSO configuration with customer Entra ID",
+      "issuetype": "Task",
+      "status": "Done",
+      "epic": "Integrations",
+      "assignee": "Sara Nilsen",
+      "reporter": "Sara Nilsen",
+      "created": "2026-05-24T08:30:00+02:00",
+      "updated": "2026-06-11T15:05:00+02:00",
+      "duedate": "2026-08-28",
+      "labels": [],
+      "comment_count": 1,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "Done",
+          "at": "2026-06-11T13:00:00+02:00",
+          "by": "Sara Nilsen"
+        }
+      ]
+    },
+    {
+      "key": "VLE-219",
+      "summary": "Fix SSO login loop for field workers",
+      "issuetype": "Bug",
+      "status": "In Progress",
+      "epic": "Integrations",
+      "assignee": "Sara Nilsen",
+      "reporter": "Sara Nilsen",
+      "created": "2026-05-31T08:30:00+02:00",
+      "updated": "2026-06-11T15:05:00+02:00",
+      "duedate": "2026-09-16",
+      "labels": [],
+      "comment_count": 7,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "To Do",
+          "to": "In Progress",
+          "at": "2026-06-11T13:00:00+02:00",
+          "by": "Sara Nilsen"
+        }
+      ]
+    },
+    {
+      "key": "VLE-220",
+      "summary": "Admin training session 1",
+      "issuetype": "Task",
+      "status": "To Do",
+      "epic": "Training and handover",
+      "assignee": "Jonas Berg",
+      "reporter": "Jonas Berg",
+      "created": "2026-05-22T08:30:00+02:00",
+      "updated": "2026-05-22T15:05:00+02:00",
+      "duedate": "2026-10-07",
+      "labels": [],
+      "comment_count": 1,
+      "changelog": []
+    },
+    {
+      "key": "VLE-221",
+      "summary": "Manager training material",
+      "issuetype": "Task",
+      "status": "To Do",
+      "epic": "Training and handover",
+      "assignee": "Jonas Berg",
+      "reporter": "Jonas Berg",
+      "created": "2026-05-17T08:30:00+02:00",
+      "updated": "2026-05-17T15:05:00+02:00",
+      "duedate": "2026-10-12",
+      "labels": [],
+      "comment_count": 6,
+      "changelog": []
+    },
+    {
+      "key": "VLE-222",
+      "summary": "Hand over to Customer Success",
+      "issuetype": "Task",
+      "status": "To Do",
+      "epic": "Training and handover",
+      "assignee": "Jonas Berg",
+      "reporter": "Jonas Berg",
+      "created": "2026-05-15T08:30:00+02:00",
+      "updated": "2026-05-15T15:05:00+02:00",
+      "duedate": "2026-10-30",
+      "labels": [],
+      "comment_count": 7,
+      "changelog": []
+    },
+    {
+      "key": "VLE-223",
+      "summary": "Go-live readiness check",
+      "issuetype": "Milestone",
+      "status": "To Do",
+      "epic": "Go-live",
+      "assignee": "Jonas Berg",
+      "reporter": "Jonas Berg",
+      "created": "2026-05-11T08:30:00+02:00",
+      "updated": "2026-05-11T15:05:00+02:00",
+      "duedate": "2026-10-14",
+      "labels": [
+        "milestone"
+      ],
+      "comment_count": 1,
+      "changelog": []
+    },
+    {
+      "key": "VLE-224",
+      "summary": "Go-live Vestlandske Energi",
+      "issuetype": "Milestone",
+      "status": "To Do",
+      "epic": "Go-live",
+      "assignee": "Jonas Berg",
+      "reporter": "Jonas Berg",
+      "created": "2026-05-11T08:30:00+02:00",
+      "updated": "2026-05-11T15:05:00+02:00",
+      "duedate": "2026-10-19",
+      "labels": [
+        "milestone"
+      ],
+      "comment_count": 7,
+      "changelog": []
+    }
+  ]
+}

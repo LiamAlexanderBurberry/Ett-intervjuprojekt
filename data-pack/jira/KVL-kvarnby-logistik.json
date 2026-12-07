@@ -1,0 +1,265 @@
+{
+  "export": {
+    "source": "Jira Cloud (synthetic)",
+    "exported_at": "2026-09-24T16:00:00+02:00",
+    "jql": "project = KVL ORDER BY key ASC",
+    "project": {
+      "key": "KVL",
+      "name": "Kvarnby Logistik AB",
+      "workflow_statuses": [
+        "Open",
+        "Doing",
+        "Waiting for customer",
+        "Closed"
+      ]
+    }
+  },
+  "issues": [
+    {
+      "key": "KVL-301",
+      "summary": "Kick-off workshop with Kvarnby Logistik",
+      "issuetype": "Task",
+      "status": "Closed",
+      "epic": "Project setup",
+      "assignee": "Maja Lindqvist",
+      "reporter": "Maja Lindqvist",
+      "created": "2026-09-11T08:30:00+02:00",
+      "updated": "2026-09-24T15:05:00+02:00",
+      "duedate": "2026-09-04",
+      "labels": [],
+      "comment_count": 1,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "Open",
+          "to": "Closed",
+          "at": "2026-09-24T13:00:00+02:00",
+          "by": "Maja Lindqvist"
+        }
+      ]
+    },
+    {
+      "key": "KVL-302",
+      "summary": "Agree project plan and steering group dates",
+      "issuetype": "Task",
+      "status": "Closed",
+      "epic": "Project setup",
+      "assignee": "Maja Lindqvist",
+      "reporter": "Maja Lindqvist",
+      "created": "2026-09-12T08:30:00+02:00",
+      "updated": "2026-09-21T15:05:00+02:00",
+      "duedate": "2026-09-11",
+      "labels": [],
+      "comment_count": 3,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "Open",
+          "to": "Closed",
+          "at": "2026-09-21T13:00:00+02:00",
+          "by": "Maja Lindqvist"
+        }
+      ]
+    },
+    {
+      "key": "KVL-303",
+      "summary": "Set up customer test environment",
+      "issuetype": "Task",
+      "status": "Doing",
+      "epic": "Project setup",
+      "assignee": "Oskar Holm",
+      "reporter": "Oskar Holm",
+      "created": "2026-08-27T08:30:00+02:00",
+      "updated": "2026-09-18T15:05:00+02:00",
+      "duedate": "2026-09-25",
+      "labels": [],
+      "comment_count": 0,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "Open",
+          "to": "Doing",
+          "at": "2026-09-18T13:00:00+02:00",
+          "by": "Oskar Holm"
+        }
+      ]
+    },
+    {
+      "key": "KVL-304",
+      "summary": "Confirm Swedish collective agreement scope",
+      "issuetype": "Task",
+      "status": "Waiting for customer",
+      "epic": "Project setup",
+      "assignee": "Maja Lindqvist",
+      "reporter": "Maja Lindqvist",
+      "created": "2026-09-10T08:30:00+02:00",
+      "updated": "2026-09-21T15:05:00+02:00",
+      "duedate": "2026-09-18",
+      "labels": [
+        "customer-action"
+      ],
+      "comment_count": 5,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "Open",
+          "to": "Waiting for customer",
+          "at": "2026-09-21T13:00:00+02:00",
+          "by": "Maja Lindqvist"
+        }
+      ]
+    },
+    {
+      "key": "KVL-305",
+      "summary": "Receive org structure file",
+      "issuetype": "Data request",
+      "status": "Waiting for customer",
+      "epic": "Core HR data migration",
+      "assignee": "Oskar Holm",
+      "reporter": "Oskar Holm",
+      "created": "2026-08-28T08:30:00+02:00",
+      "updated": "2026-08-31T15:05:00+02:00",
+      "duedate": "2026-09-25",
+      "labels": [
+        "customer-action"
+      ],
+      "comment_count": 5,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "Open",
+          "to": "Waiting for customer",
+          "at": "2026-08-31T13:00:00+02:00",
+          "by": "Oskar Holm"
+        }
+      ]
+    },
+    {
+      "key": "KVL-306",
+      "summary": "Receive employee master data file",
+      "issuetype": "Data request",
+      "status": "Open",
+      "epic": "Core HR data migration",
+      "assignee": "Oskar Holm",
+      "reporter": "Oskar Holm",
+      "created": "2026-09-11T08:30:00+02:00",
+      "updated": "2026-09-11T15:05:00+02:00",
+      "duedate": "2026-10-16",
+      "labels": [
+        "customer-action"
+      ],
+      "comment_count": 9,
+      "changelog": []
+    },
+    {
+      "key": "KVL-307",
+      "summary": "Migration test run 1",
+      "issuetype": "Task",
+      "status": "Open",
+      "epic": "Core HR data migration",
+      "assignee": "Oskar Holm",
+      "reporter": "Oskar Holm",
+      "created": "2026-09-08T08:30:00+02:00",
+      "updated": "2026-09-08T15:05:00+02:00",
+      "duedate": "2026-11-06",
+      "labels": [],
+      "comment_count": 2,
+      "changelog": []
+    },
+    {
+      "key": "KVL-308",
+      "summary": "Absence requirements workshop",
+      "issuetype": "Task",
+      "status": "Doing",
+      "epic": "Absence configuration",
+      "assignee": "Maja Lindqvist",
+      "reporter": "Maja Lindqvist",
+      "created": "2026-09-10T08:30:00+02:00",
+      "updated": "2026-09-20T15:05:00+02:00",
+      "duedate": "2026-10-01",
+      "labels": [],
+      "comment_count": 7,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "Open",
+          "to": "Doing",
+          "at": "2026-09-20T13:00:00+02:00",
+          "by": "Maja Lindqvist"
+        }
+      ]
+    },
+    {
+      "key": "KVL-309",
+      "summary": "Configure absence types",
+      "issuetype": "Task",
+      "status": "Open",
+      "epic": "Absence configuration",
+      "assignee": "Maja Lindqvist",
+      "reporter": "Maja Lindqvist",
+      "created": "2026-09-11T08:30:00+02:00",
+      "updated": "2026-09-11T15:05:00+02:00",
+      "duedate": "2026-10-30",
+      "labels": [],
+      "comment_count": 2,
+      "changelog": []
+    },
+    {
+      "key": "KVL-310",
+      "summary": "Payroll integration discovery (Hogia)",
+      "issuetype": "Task",
+      "status": "Doing",
+      "epic": "Integrations",
+      "assignee": "Oskar Holm",
+      "reporter": "Oskar Holm",
+      "created": "2026-09-12T08:30:00+02:00",
+      "updated": "2026-09-24T15:05:00+02:00",
+      "duedate": "2026-10-02",
+      "labels": [],
+      "comment_count": 8,
+      "changelog": [
+        {
+          "field": "status",
+          "from": "Open",
+          "to": "Doing",
+          "at": "2026-09-24T13:00:00+02:00",
+          "by": "Oskar Holm"
+        }
+      ]
+    },
+    {
+      "key": "KVL-311",
+      "summary": "SSO configuration",
+      "issuetype": "Task",
+      "status": "Open",
+      "epic": "Integrations",
+      "assignee": "Oskar Holm",
+      "reporter": "Oskar Holm",
+      "created": "2026-09-02T08:30:00+02:00",
+      "updated": "2026-09-02T15:05:00+02:00",
+      "duedate": "2026-11-13",
+      "labels": [
+        "customer-action"
+      ],
+      "comment_count": 1,
+      "changelog": []
+    },
+    {
+      "key": "KVL-312",
+      "summary": "Go-live Kvarnby Logistik",
+      "issuetype": "Milestone",
+      "status": "Open",
+      "epic": "Go-live",
+      "assignee": "Maja Lindqvist",
+      "reporter": "Maja Lindqvist",
+      "created": "2026-09-06T08:30:00+02:00",
+      "updated": "2026-09-06T15:05:00+02:00",
+      "duedate": "2027-01-11",
+      "labels": [
+        "milestone"
+      ],
+      "comment_count": 2,
+      "changelog": []
+    }
+  ]
+}

@@ -92,7 +92,7 @@ def _parse_note(path: Path) -> MeetingNote:
         r"```.*?```", "[sample data omitted]", content, flags=re.DOTALL
     )
     internal_staff_names = re.findall(
-        r"([^,]+?)\s*\(CatalystOne[^)]*\)", metadata.get("attendees", "")
+        r"([^,]+?)\s*\([^,()]+\)", metadata.get("attendees", "")
     )
     return MeetingNote(
         source_id=path.name,

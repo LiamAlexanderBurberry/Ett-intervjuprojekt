@@ -26,7 +26,7 @@ class GeneratedContent(BaseModel):
     )
     internal_detail: List[str] = Field(
         min_length=1,
-        description="Concise internal-only bullets for CatalystOne staff.",
+        description="Concise internal-only bullets for the internal team.",
     )
     source_references: List[str] = Field(
         min_length=1,
